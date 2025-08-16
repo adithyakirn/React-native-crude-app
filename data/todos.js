@@ -1,0 +1,22 @@
+export const data = [
+    { "id": 1, "title": "Finish reading the book", "completed": true },
+    { "id": 2, "title": "Go for a morning jog", "completed": false },
+    { "id": 3, "title": "Buy groceries", "completed": false },
+    { "id": 4, "title": "Complete React Native tutorial", "completed": true },
+    { "id": 5, "title": "Clean the house", "completed": false },
+    { "id": 6, "title": "Call mom", "completed": true },
+    { "id": 7, "title": "Write a blog post", "completed": false },
+    { "id": 8, "title": "Finish coding project", "completed": true },
+    { "id": 9, "title": "Practice JavaScript exercises", "completed": false },
+    { "id": 10, "title": "Attend online meeting", "completed": true },
+    { "id": 11, "title": "Organize workspace", "completed": false },
+    { "id": 12, "title": "Watch a documentary", "completed": true },
+    { "id": 13, "title": "Backup laptop files", "completed": false },
+    { "id": 14, "title": "Pay electricity bill", "completed": true },
+    { "id": 15, "title": "Reply to emails", "completed": false },
+    { "id": 16, "title": "Cook dinner", "completed": true },
+    { "id": 17, "title": "Meditate for 10 minutes", "completed": false },
+    { "id": 18, "title": "Update LinkedIn profile", "completed": true },
+    { "id": 19, "title": "Plan weekend trip", "completed": false },
+    { "id": 20, "title": "Water the plants", "completed": true }
+]
